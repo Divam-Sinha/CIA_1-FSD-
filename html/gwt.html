@@ -1,0 +1,49 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+   
+    <title>Document</title>
+</head>
+<body class="min-h-screen flex justify-center items-center bg-gray-900">
+    <main class="w-full max-w-2xl bg-black rounded-2xl p-8 shadow-xl">
+        <h2 class="text-center text-white text-4xl font-bold mb-8">
+            GYM WORKOUT TRACKER
+        </h2>
+
+        <div class="space-y-6">
+            <div>
+                <label class="text-white text-xl block mb-2" >Today's Muscle</label>
+                <input id="muscle" type="text"
+                    class="w-full p-3 rounded-lg border border-gray-500 bg-gray-800 text-white">
+            </div>
+
+            <div>
+                <label class="text-white text-xl block mb-2" >Exercise Name</label>
+                <input id="exercise" type="text"
+                    class="w-full p-3 rounded-lg border border-gray-500 bg-gray-800 text-white">
+            </div>
+
+            <div>
+                <label class="text-white text-xl block mb-2" >Sets</label>
+                <input id="sets" type="number"
+                    class="w-full p-3 rounded-lg border border-gray-500 bg-gray-800 text-white">
+            </div>
+
+            <div>
+                <label class="text-white text-xl block mb-2" >Reps</label>
+                <input id="reps" type="number"
+                    class="w-full p-3 rounded-lg border border-gray-500 bg-gray-800 text-white">
+            </div>
+
+            <button class="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg text-xl font-semibold" id="addbtn">
+                Add Workout
+            </button>
+        </div>
+        <div id="workoutlist"></div>
+    </main>
+
+    <script src="/js/gwt.js"></script>
+</body>
+</html>
